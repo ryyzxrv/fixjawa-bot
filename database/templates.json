@@ -1,0 +1,42 @@
+{
+  "kz": {
+    "subjects": [
+      "Android үшін WhatsApp сұрағы"
+    ],
+    "messages": [
+      "Құрметті WhatsApp.\nЖеке нөмірімді тіркеу кезінде мәселе туындады, қызыл суреті бар хабарлама болды \"Login not available\" ол кезде менің жеке номерім болатын.\nWhatsApp бұл мәселені тез қарап, дұрыс тіркеле аламын деп үміттенемін.\nменің жеке нөмірім ([NUMBER])\nМұның бәрі меннен [Marvin] алғыс айту."
+    ]
+  },
+  "fr": {
+    "subjects": [
+      "Question concernant WhatsApp pour Android"
+    ],
+    "messages": [
+      "Bonjour, je vous contacte concernant un problème lors de l'enregistrement d'un numéro WhatsApp.\nJe m'appelle Namasaya [Marrinet] et je rencontre le message « Connexion impossible ». Il s'agit d'un numéro personnel que je viens d'acheter.\nVoici mon numéro : [NUMBER]\nJ'espère que vous pourrez résoudre ce problème et faciliter ainsi l'inscription à WhatsApp. Merci."
+    ]
+  },
+  "ar": {
+    "subjects": [
+      "سؤال حول الواتس اب للاندرويد"
+    ],
+    "messages": [
+      "السلام عليكم ورحمة الله وبركاته\nاسمي [Ali] أود أن أستعرض المشاكل التي أواجهها\nلقد حاولت التحقق من الرقم ولكن هناك نص \"Login not available now\" عندما أكون مالك الرقم، يرجى مراجعته على الفور. هذا هو رقمي\n[NUMBER]\nالسلام عليكم ورحمة الله وبركاته، شكرا لكم."
+    ]
+  },
+  "jp": {
+    "subjects": [
+      "Android版WhatsAppに関する質問"
+    ],
+    "messages": [
+      "こんにちはWhatsApp番号を登録する際に発生した問題を確認するためにここに来ました。\nナマサヤ [Ayaka] そして問題に遭遇しました \"Login not available\" その番号は私が購入したばかりの個人番号です。\nこれが私の番号です [NUMBER]\nこの問題をうまく解決して、WhatsApp への登録が簡単になることを願っています。ありがとう。"
+    ]
+  },
+  "es": {
+    "subjects": [
+      "Pregunta sobre WhatsApp para Android"
+    ],
+    "messages": [
+      "Hola, me comunico con ustedes para consultar sobre un problema que tengo al registrar un número de WhatsApp.\nNamasaya [Elna] Me aparece el mensaje \"Inicio de sesión no disponible\". El número es personal y lo acabo de comprar.\nEste es mi número: [NUMBER]"
+    ]
+  }
+}

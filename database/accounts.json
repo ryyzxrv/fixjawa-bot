@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "email": "saraplohyaa@gmail.com",
+    "provider": "gmail",
+    "app_password": "ymzr cdnl bmnw cvho",
+    "status": "active",
+    "owner_note": "Ditambahkan oleh Owner pada 12/11/2025, 15.06.06"
+  },
+  {
+    "id": 2,
+    "email": "raffyasadalfazzah@gmail.com",
+    "provider": "gmail",
+    "app_password": "tntd skff nyhj atjr",
+    "status": "active",
+    "owner_note": "Ditambahkan oleh Owner pada 12/11/2025, 15.06.32"
+  },
+  {
+    "id": 3,
+    "email": "koramaavirda@gmail.com",
+    "provider": "gmail",
+    "app_password": "npgq fjkq ipgo hgax",
+    "status": "active",
+    "owner_note": "Ditambahkan oleh Owner pada 12/11/2025, 15.06.55"
+  },
+  {
+    "id": 4,
+    "email": "andressonmatthew@gmail.com",
+    "provider": "gmail",
+    "app_password": "kwjc dpjs jicv mgfo",
+    "status": "active",
+    "owner_note": "Ditambahkan oleh Owner pada 24/11/2025, 11.45.49"
+  }
+]
